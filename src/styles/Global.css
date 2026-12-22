@@ -1,0 +1,196 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  font-family: Arial, Helvetica, sans-serif;
+  color: #222222;
+  background: #ffffff;
+
+  --primary-red: #c92127;
+  --dark-black: #171717;
+  --light-background: #f7f6f3;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-width: 320px;
+  background: #ffffff;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+img {
+  max-width: 100%;
+}
+
+main {
+  min-height: 60vh;
+}
+
+
+
+/* ==========================================
+   ARTISTIC SECTION HEADINGS
+========================================== */
+
+.art-heading {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 30px;
+  text-align: center;
+}
+
+/* Heading with textured lines */
+
+.art-heading-title {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  width: 100%;
+}
+
+.art-heading-title h1,
+.art-heading-title h2 {
+  margin: 0;
+  color: #171717;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 26px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  line-height: 1.4;
+  text-transform: uppercase;
+}
+
+
+/* Artistic red underline */
+
+.art-heading-underline {
+  display: block;
+  width: 85px;
+  height: 6px;
+  margin-top: 9px;
+
+  background: linear-gradient(90deg,
+      transparent 0%,
+      #a7191f 8%,
+      #c92127 35%,
+      #ed454b 70%,
+      transparent 100%);
+
+  clip-path: polygon(0 45%,
+      15% 25%,
+      35% 40%,
+      55% 10%,
+      75% 35%,
+      100% 20%,
+      96% 75%,
+      70% 65%,
+      45% 90%,
+      20% 65%,
+      2% 85%);
+}
+
+/* Light heading variation */
+
+.art-heading.light .art-heading-title h1,
+.art-heading.light .art-heading-title h2 {
+  color: #ffffff;
+}
+
+
+
+.art-heading.light .art-heading-title::before,
+.art-heading.light .art-heading-title::after {
+  background:
+    repeating-linear-gradient(175deg,
+      #ed454b 0px,
+      #ed454b 1px,
+      transparent 1px,
+      transparent 3px);
+}
+
+/* Responsive */
+
+@media (max-width: 600px) {
+  .art-heading {
+    margin-bottom: 24px;
+  }
+
+  .art-heading-title {
+    gap: 9px;
+  }
+
+  .art-heading-title h1,
+  .art-heading-title h2 {
+    font-size: 20px;
+  }
+
+  .art-heading-title::before,
+  .art-heading-title::after {
+    width: 28px;
+    height: 6px;
+  }
+
+  .art-heading-underline {
+    width: 65px;
+    height: 5px;
+  }
+}
+
+@media (max-width: 380px) {
+  .art-heading-title {
+    gap: 6px;
+  }
+
+  .art-heading-title h1,
+  .art-heading-title h2 {
+    font-size: 17px;
+  }
+
+  .art-heading-title::before,
+  .art-heading-title::after {
+    width: 20px;
+  }
+}
+
+.not-found-page {
+    min-height: 60vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 50px 20px;
+    background: #f5f4f1;
+    color: #171717;
+}
+
+.not-found-page h1 {
+    margin: 0;
+    color: #c92127;
+    font-size: 80px;
+}
+
+.not-found-page a {
+    margin-top: 15px;
+    padding: 12px 24px;
+    background: #c92127;
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 5px;
+}

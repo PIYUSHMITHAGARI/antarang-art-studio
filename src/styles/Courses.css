@@ -1,0 +1,609 @@
+/* ==========================================
+   COURSES PAGE - GLOBAL
+========================================== */
+
+.courses-page {
+    width: 100%;
+    min-height: 100vh;
+    background: #f5f4f1;
+    color: #171717;
+    overflow: hidden;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.courses-page * {
+    box-sizing: border-box;
+}
+
+/* ==========================================
+   COURSES SECTION
+========================================== */
+
+.courses-list-section {
+    width: 100%;
+    padding: 30px 5% 40px;
+    background: #f5f4f1;
+}
+
+/* ==========================================
+   SECTION HEADINGS
+========================================== */
+
+.courses-section-heading {
+    width: 100%;
+    text-align: center;
+    margin-bottom: 24px;
+}
+
+.courses-section-heading h1,
+.courses-section-heading h2 {
+    margin: 0;
+    color: #171717;
+    font-size: 24px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    line-height: 1.4;
+}
+
+.courses-section-heading p {
+    margin: 8px 0 0;
+    color: #333333;
+    font-size: 20px;
+    line-height: 0.5;
+}
+
+#sub-heading {
+    color: #030303;
+}
+
+/* ==========================================
+   COURSES GRID - THREE CARDS PER ROW
+========================================== */
+
+.courses-grid {
+    width: 100%;
+    max-width: 1250px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 14px;
+    align-items: stretch;
+}
+
+/* ==========================================
+   COURSE CARD
+========================================== */
+
+.course-card {
+    position: relative;
+    width: 100%;
+    min-width: 0;
+    min-height: 190px;
+    display: flex;
+    flex-direction: row;
+    overflow: hidden;
+    background: #171717;
+    border: 1px solid #333333;
+    border-radius: 6px;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.18);
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease,
+        border-color 0.3s ease;
+}
+
+.course-card:hover {
+    transform: translateY(-4px);
+    border-color: #c92127;
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.25);
+}
+
+.course-card::before {
+    content: "";
+    position: absolute;
+    z-index: 5;
+    top: 0;
+    left: 0;
+    width: 0;
+    height: 3px;
+    background: #c92127;
+    transition: width 0.35s ease;
+}
+
+.course-card:hover::before {
+    width: 100%;
+}
+
+/* ==========================================
+   COURSE IMAGE - LEFT SIDE
+========================================== */
+
+.course-image {
+    flex: 0 0 38%;
+    width: 38%;
+    min-width: 0;
+    min-height: 190px;
+    overflow: hidden;
+    background: #292929;
+}
+
+.course-image img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    min-height: 190px;
+    object-fit: cover;
+    object-position: center;
+    transition:
+        transform 0.45s ease,
+        filter 0.4s ease;
+}
+
+.course-card:hover .course-image img {
+    transform: scale(1.05);
+    filter: brightness(0.9);
+}
+
+/* ==========================================
+   COURSE CONTENT - RIGHT SIDE
+========================================== */
+
+.course-content {
+    flex: 1;
+    min-width: 0;
+    padding: 11px 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    background: #171717;
+    color: #ffffff;
+    transition: background 0.3s ease;
+}
+
+.course-card:hover .course-content {
+    background: #202020;
+}
+
+.course-content h2 {
+    width: 100%;
+    margin: 0 0 7px;
+    color: #ffffff;
+    font-size: 13px;
+    font-weight: 700;
+    line-height: 1.3;
+}
+
+.course-description {
+    margin: 0 0 7px;
+    color: #dddddd;
+    font-size: 10px;
+    line-height: 1.4;
+}
+
+/* ==========================================
+   COURSE DETAILS
+========================================== */
+
+.course-details {
+    width: 100%;
+    margin-bottom: 8px;
+}
+
+.course-details p {
+    margin: 0 0 4px;
+    color: #eeeeee;
+    font-size: 10px;
+    line-height: 1.4;
+    overflow-wrap: anywhere;
+}
+
+.course-details p span {
+    color: #ed454b;
+    font-size: 10px;
+    font-weight: 700;
+}
+
+/* ==========================================
+   BATCHES, FEES AND ACTIVITIES
+========================================== */
+
+.course-extra-details {
+    width: 100%;
+    margin-top: 5px;
+}
+
+.course-extra-details h3 {
+    margin: 0 0 4px;
+    color: #ffffff;
+    font-size: 11px;
+    font-weight: 700;
+    line-height: 1.4;
+}
+
+.course-extra-details ul {
+    margin: 0;
+    padding-left: 13px;
+}
+
+.course-extra-details li {
+    margin: 0 0 3px;
+    color: #eeeeee;
+    font-size: 9px;
+    line-height: 1.35;
+    overflow-wrap: anywhere;
+}
+
+.course-admission-fee {
+    margin-top: 4px !important;
+}
+
+.course-contact-note {
+    margin: 5px 0 0;
+    color: #ed454b !important;
+    font-size: 9px !important;
+    font-weight: 600;
+    line-height: 1.4;
+}
+
+/* ==========================================
+   ENQUIRE BUTTON
+========================================== */
+
+.course-enroll-button {
+    display: inline-block;
+    margin-top: auto;
+    padding: 7px 13px;
+    border: 1px solid #c92127;
+    border-radius: 3px;
+    background: #c92127;
+    color: #ffffff;
+    font-size: 10px;
+    font-weight: 700;
+    text-align: center;
+    text-decoration: none;
+    transition:
+        background 0.3s ease,
+        color 0.3s ease,
+        transform 0.3s ease;
+}
+
+.course-enroll-button:hover {
+    background: #ffffff;
+    border-color: #ffffff;
+    color: #c92127;
+    transform: translateY(-2px);
+}
+
+/* ==========================================
+   UPCOMING EXHIBITION CARD
+   SAME DESIGN AS COURSE CARDS
+========================================== */
+
+.exhibition-course-card {
+    align-self: stretch;
+}
+
+.exhibition-status {
+    display: inline-block;
+    margin: 0 0 7px;
+    padding: 5px 7px;
+    background: #c92127;
+    color: #ffffff;
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    border-radius: 3px;
+}
+
+.exhibition-card-details {
+    margin-top: 2px;
+}
+
+.exhibition-card-details p:first-child {
+    margin-bottom: 8px;
+    color: #cccccc;
+}
+
+/* ==========================================
+   STUDENT ARTWORK SHOWCASE
+========================================== */
+
+.student-artwork-section {
+    width: 100%;
+    padding: 35px 5% 45px;
+    background: #111111;
+}
+
+.student-artwork-section .courses-section-heading {
+    margin-bottom: 25px;
+}
+
+.student-artwork-section .courses-section-heading h2 {
+    color: #ffffff;
+    font-size: 24px;
+}
+
+.student-artwork-section .courses-section-heading p {
+    color: #dddddd;
+}
+
+/* Artwork grid */
+
+.student-artwork-grid {
+    width: 100%;
+    max-width: 1250px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+}
+
+/* Artwork card */
+
+.student-artwork-card {
+    position: relative;
+    width: 100%;
+    height: 230px;
+    overflow: hidden;
+    border: 1px solid #333333;
+    border-radius: 6px;
+    background: #222222;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+    transition:
+        transform 0.3s ease,
+        border-color 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.student-artwork-card:hover {
+    transform: translateY(-5px);
+    border-color: #c92127;
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.4);
+}
+
+.student-artwork-card img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    transition:
+        transform 0.5s ease,
+        filter 0.4s ease;
+}
+
+.student-artwork-card:hover img {
+    transform: scale(1.06);
+    filter: brightness(0.9);
+}
+
+/* ==========================================
+   TABLET RESPONSIVE
+========================================== */
+
+@media (max-width: 1100px) {
+
+    .courses-list-section {
+        padding-left: 4%;
+        padding-right: 4%;
+    }
+
+    .courses-grid {
+        gap: 12px;
+    }
+
+    .course-image {
+        flex-basis: 36%;
+        width: 36%;
+    }
+
+    .course-content {
+        padding: 10px 9px;
+    }
+
+    .course-content h2 {
+        font-size: 12px;
+    }
+
+    .course-details p,
+    .course-details p span {
+        font-size: 9px;
+    }
+
+    .course-extra-details li {
+        font-size: 8px;
+    }
+
+    .student-artwork-grid {
+        gap: 14px;
+    }
+}
+
+/* ==========================================
+   SMALL TABLETS
+========================================== */
+
+@media (max-width: 850px) {
+
+    .courses-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 16px;
+    }
+
+    .course-card {
+        min-height: 190px;
+    }
+
+    .course-image,
+    .course-image img {
+        min-height: 190px;
+    }
+
+    .course-content {
+        padding: 12px;
+    }
+
+    .course-content h2 {
+        font-size: 14px;
+    }
+
+    .course-details p,
+    .course-details p span {
+        font-size: 10px;
+    }
+
+    .course-extra-details li {
+        font-size: 9px;
+    }
+
+    .student-artwork-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .student-artwork-card {
+        height: 240px;
+    }
+}
+
+/* ==========================================
+   MOBILE RESPONSIVE
+========================================== */
+
+@media (max-width: 600px) {
+
+    .courses-list-section {
+        padding: 25px 5% 35px;
+    }
+
+    .courses-section-heading {
+        margin-bottom: 22px;
+    }
+
+    .courses-section-heading h1,
+    .courses-section-heading h2 {
+        font-size: 21px;
+    }
+
+    .courses-section-heading p {
+        font-size: 12px;
+    }
+
+    .courses-grid {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .course-card {
+        min-height: 190px;
+    }
+
+    .course-image,
+    .course-image img {
+        min-height: 190px;
+    }
+
+    .course-content {
+        padding: 12px;
+    }
+
+    .course-content h2 {
+        font-size: 14px;
+    }
+
+    .course-details p,
+    .course-details p span {
+        font-size: 11px;
+    }
+
+    .course-extra-details h3 {
+        font-size: 12px;
+    }
+
+    .course-extra-details li {
+        font-size: 10px;
+    }
+
+    .course-enroll-button {
+        margin-top: 10px;
+    }
+
+    /* Student artwork */
+
+    .student-artwork-section {
+        padding: 30px 5% 35px;
+    }
+
+    .student-artwork-section .courses-section-heading h2 {
+        font-size: 20px;
+    }
+
+    .student-artwork-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    .student-artwork-card {
+        height: 190px;
+    }
+}
+
+/* ==========================================
+   SMALL MOBILE
+========================================== */
+
+@media (max-width: 380px) {
+
+    .course-card {
+        min-height: 180px;
+    }
+
+    .course-image,
+    .course-image img {
+        min-height: 180px;
+    }
+
+    .course-content {
+        padding: 10px;
+    }
+
+    .course-content h2 {
+        font-size: 13px;
+    }
+
+    .course-details p,
+    .course-details p span,
+    .course-extra-details li {
+        font-size: 9px;
+    }
+
+    .course-enroll-button {
+        padding: 6px 10px;
+        font-size: 9px;
+    }
+
+    .student-artwork-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .student-artwork-card {
+        height: 240px;
+    }
+}
+
+/* ==========================================
+   ACCESSIBILITY
+========================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .course-card,
+    .course-card::before,
+    .course-image img,
+    .course-content,
+    .course-enroll-button,
+    .student-artwork-card,
+    .student-artwork-card img {
+        transition: none !important;
+        animation: none !important;
+    }
+}
