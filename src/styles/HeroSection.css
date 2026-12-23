@@ -206,18 +206,22 @@
     opacity: 0.9;
 }
 
-/* ==========================================
-   LARGE LAPTOP & DESKTOP
-========================================== */
+/* LARGE LAPTOP & DESKTOP */
 
 @media (min-width: 1400px) {
     .hero-section {
         min-height: 390px;
-        padding-left: 9%;
+        padding-left: 7%;
+        padding-right: 7%;
     }
 
     .hero-content {
-        max-width: 500px;
+        width: 45%;
+        max-width: 480px;
+    }
+
+    .hero-content h1 {
+        font-size: 53px;
     }
 }
 
