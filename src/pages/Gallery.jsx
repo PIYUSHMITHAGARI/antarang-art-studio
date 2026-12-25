@@ -191,13 +191,13 @@ const ARTWORKS = [
     id: 30,
     title: 'Canvas Abstract Art',
     category: 'Canvas Paintings',
-    image: '/images/gallery/canvas4.png',
+    image: '/images/gallery/canvas4.jpeg',
   },
   {
     id: 31,
     title: 'Canvas Abstract Art',
     category: 'Canvas Paintings',
-    image: '/images/gallery/canvas5.png',
+    image: '/images/gallery/canvas5.jpeg',
   },
   {
     id: 32,
@@ -209,7 +209,7 @@ const ARTWORKS = [
     id: 33,
     title: 'Wall Art Design',
     category: 'Wall Paintings',
-    image: '/images/gallery/wall6.png',
+    image: '/images/gallery/wall6.jpeg',
   }, {
     id: 34,
     title: 'Wall Art Design',
@@ -220,7 +220,8 @@ const ARTWORKS = [
     title: 'Wall Art Design',
     category: 'Wall Paintings',
     image: '/images/gallery/wall8.png',
-  }, {
+  },
+  {
     id: 36,
     title: 'Wall Art Design',
     category: 'Wall Paintings',
@@ -230,14 +231,122 @@ const ARTWORKS = [
     id: 37,
     title: 'Canvas Landscape',
     category: 'Canvas Paintings',
-    image: '/images/gallery/canvas7.jpeg',
+    image: '/images/gallery/canvas6.jpeg',
   },
   {
     id: 38,
     title: 'Canvas Landscape',
     category: 'Canvas Paintings',
+    image: '/images/gallery/canvas7.jpeg',
+  },
+  {
+    id: 39,
+    title: 'Glass Painting Design 1',
+    category: 'Glass Paintings',
+    image: '/images/gallery/glass10.jpeg',
+  },
+  {
+    id: 40,
+    title: 'Glass Painting Design 1',
+    category: 'Glass Paintings',
+    image: '/images/gallery/glass11.jpeg',
+  },
+  {
+    id: 41,
+    title: 'Portrait Artwork 1',
+    category: 'Portrait Work',
+    image: '/images/gallery/portrait10.jpeg',
+  },
+  {
+    id: 42,
+    title: 'Portrait Artwork 1',
+    category: 'Portrait Work',
+    image: '/images/gallery/portrait11.jpeg',
+  },
+  {
+    id: 43,
+    title: 'Portrait Artwork 1',
+    category: 'Portrait Work',
+    image: '/images/gallery/portrait12.jpeg',
+  },
+  {
+    id: 44,
+    title: 'Portrait Artwork 1',
+    category: 'Portrait Work',
+    image: '/images/gallery/portrait13.jpeg',
+  },
+  {
+    id: 45,
+    title: 'Portrait Artwork 1',
+    category: 'Portrait Work',
+    image: '/images/gallery/portrait14.jpeg',
+  },
+  {
+    id: 46,
+    title: 'Canvas Landscape',
+    category: 'Canvas Paintings',
     image: '/images/gallery/canvas8.jpeg',
-  }
+  },
+  {
+    id: 47,
+    title: 'Canvas Landscape',
+    category: 'Canvas Paintings',
+    image: '/images/gallery/canvas9.jpeg',
+  },
+  {
+    id: 48,
+    title: 'Canvas Landscape',
+    category: 'Canvas Paintings',
+    image: '/images/gallery/canvas10.jpeg',
+  },
+  {
+    id: 49,
+    title: 'Canvas Landscape',
+    category: 'Canvas Paintings',
+    image: '/images/gallery/canvas11.jpeg',
+  },
+  {
+    id: 50,
+    title: 'Glass Painting Design 1',
+    category: 'Glass Paintings',
+    image: '/images/gallery/glass12.jpeg',
+  },
+  {
+    id: 51,
+    title: 'Glass Painting Design 1',
+    category: 'Glass Paintings',
+    image: '/images/gallery/glass13.jpeg',
+  },
+  {
+    id: 52,
+    title: 'Canvas Landscape',
+    category: 'Canvas Paintings',
+    image: '/images/gallery/canvas12.jpeg',
+  },
+  {
+    id: 53,
+    title: 'Portrait Artwork 1',
+    category: 'Portrait Work',
+    image: '/images/gallery/portrait15.jpeg',
+  },
+  {
+    id: 54,
+    title: 'Portrait Artwork 1',
+    category: 'Portrait Work',
+    image: '/images/gallery/portrait16.jpeg',
+  },
+  {
+    id: 55,
+    title: 'Portrait Artwork 1',
+    category: 'Portrait Work',
+    image: '/images/gallery/portrait17.jpeg',
+  },
+  {
+    id: 56,
+    title: 'Portrait Artwork 1',
+    category: 'Portrait Work',
+    image: '/images/gallery/portrait18.jpeg',
+  },
 ];
 
 function Gallery() {

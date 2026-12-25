@@ -49,6 +49,13 @@ const ARTISTS = [
     image: '/images/artists/artist3.jpeg',
     description: 'Expert in Portraits and large-scale art installations.'
   },
+  {
+    id: 5,
+    name: 'Shree Pravin Madanlal Pardeshi ',
+    role: 'Tabla Vishard',
+    image: '/images/artists/artist4.jpeg',
+    description: 'Tabla Visharad artist passionate about Indian classical music.'
+  },
 ];
 
 const ACHIEVEMENTS = [

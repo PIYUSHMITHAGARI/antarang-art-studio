@@ -1,12 +1,17 @@
+
 import { useState } from 'react';
-import { Link, NavLink } from 'react-router-dom';
+import { Link, NavLink, useLocation } from 'react-router-dom';
 import { FaBars, FaTimes } from 'react-icons/fa';
 import '../styles/Navbar.css';
 
 function Navbar() {
   const [menuOpen, setMenuOpen] = useState(false);
+  const location = useLocation();
 
   const closeMenu = () => setMenuOpen(false);
+
+  // Hide Enquire Now button on Contact page
+  const hideEnquiryButton = location.pathname === '/contact';
 
   const navItems = [
     { name: 'Home', path: '/' },
@@ -61,13 +66,15 @@ function Navbar() {
           </NavLink>
         ))}
 
-        <Link
-          to="/contact"
-          className="nav-enquiry"
-          onClick={closeMenu}
-        >
-          Enquire Now
-        </Link>
+        {!hideEnquiryButton && (
+          <Link
+            to="/contact"
+            className="nav-enquiry"
+            onClick={closeMenu}
+          >
+            Enquire Now
+          </Link>
+        )}
       </nav>
     </header>
   );
