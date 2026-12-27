@@ -1,5 +1,10 @@
 import { useEffect } from 'react';
-import { BrowserRouter, Route, Routes, useLocation } from 'react-router-dom';
+import {
+  BrowserRouter,
+  Route,
+  Routes,
+  useLocation
+} from 'react-router-dom';
 
 import Navbar from './components/Navbar';
 import Footer from './components/Footer';
@@ -9,6 +14,8 @@ import About from './pages/About';
 import Courses from './pages/Courses';
 import Gallery from './pages/Gallery';
 import Contact from './pages/Contact';
+import ExhibitionDetails from './pages/ExhibitionDetails';
+import AchievementDetails from './pages/AchievementDetails';
 
 import SEO from './components/SEO';
 
@@ -61,6 +68,19 @@ function App() {
             <Route path="/courses" element={<Courses />} />
             <Route path="/gallery" element={<Gallery />} />
             <Route path="/contact" element={<Contact />} />
+
+            {/* Exhibition Details */}
+            <Route
+              path="/exhibitions/:slug"
+              element={<ExhibitionDetails />}
+            />
+
+            {/* Achievement Details */}
+            <Route
+              path="/achievements/:slug"
+              element={<AchievementDetails />}
+            />
+
             <Route path="*" element={<NotFound />} />
           </Routes>
         </main>

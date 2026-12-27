@@ -1,4 +1,5 @@
 import { useRef } from 'react';
+import { Link } from 'react-router-dom';
 
 import {
   FaChevronLeft,
@@ -7,40 +8,7 @@ import {
   FaMapMarkerAlt
 } from 'react-icons/fa';
 
-const exhibitions = [
-  {
-    id: 1,
-    title: 'Colors of Expression',
-    type: 'Featured Exhibition',
-    date: '15 - 20 June, 2027',
-    location: 'Antarang Art Gallery',
-    image: '/images/home/exhibition1.jpeg'
-  },
-  {
-    id: 2,
-    title: 'Watercolor Exploration',
-    type: 'Workshop',
-    date: '22 June, 2027',
-    location: 'Antarang Art Studio',
-    image: '/images/home/exhibition2.jpeg'
-  },
-  {
-    id: 3,
-    title: 'Beyond Boundaries',
-    type: 'Future Exhibition',
-    date: '05 - 12 July, 2027',
-    location: 'Antarang Art Gallery',
-    image: '/images/home/exhibition3.jpeg'
-  },
-  {
-    id: 4,
-    title: 'Portrait Mastery',
-    type: 'Workshop',
-    date: '13 July, 2027',
-    location: 'Antarang Art Studio',
-    image: '/images/home/exhibition4.jpeg'
-  }
-];
+import { exhibitions } from '../../data/exhibitions';
 
 function ExhibitionSlider() {
   const sliderRef = useRef(null);
@@ -61,12 +29,14 @@ function ExhibitionSlider() {
         <div className="art-heading-title">
           <h2>Upcoming Exhibitions & Workshops</h2>
         </div>
+
         <span className="art-heading-underline"></span>
       </div>
 
       <div className="exhibition-wrapper">
 
         <button
+          type="button"
           className="slider-arrow"
           onClick={() => scrollSlider('prev')}
           aria-label="Previous exhibitions"
@@ -78,9 +48,17 @@ function ExhibitionSlider() {
 
           {exhibitions.map((event) => (
 
-            <article className="exhibition-card" key={event.id}>
+            <Link
+              to={`/exhibitions/${event.slug}`}
+              className="exhibition-card"
+              key={event.id}
+              aria-label={`View details for ${event.title}`}
+            >
 
-              <img src={event.image} alt={event.title} />
+              <img
+                src={event.image}
+                alt={event.title}
+              />
 
               <div className="exhibition-overlay">
 
@@ -100,15 +78,20 @@ function ExhibitionSlider() {
                   {event.location}
                 </p>
 
+                <span className="view-exhibition">
+                  View Details →
+                </span>
+
               </div>
 
-            </article>
+            </Link>
 
           ))}
 
         </div>
 
         <button
+          type="button"
           className="slider-arrow"
           onClick={() => scrollSlider('next')}
           aria-label="Next exhibitions"

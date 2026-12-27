@@ -1,5 +1,8 @@
+import { Link } from 'react-router-dom';
 
 import SEO from '../components/SEO';
+import { achievements } from '../data/achievements';
+
 import '../styles/About.css';
 
 const STUDIO_INFO = [
@@ -44,18 +47,18 @@ const ARTISTS = [
   },
   {
     id: 4,
-    name: 'Priyanshu jayendra mithagari ',
+    name: 'Priyanshu jayendra mithagari',
     role: 'Fine Artist',
     image: '/images/artists/artist3.jpeg',
     description: 'Expert in Portraits and large-scale art installations.'
   },
   {
     id: 5,
-    name: 'Shree Pravin Madanlal Pardeshi ',
+    name: 'Shree Pravin Madanlal Pardeshi',
     role: 'Tabla Vishard',
     image: '/images/artists/artist4.jpeg',
     description: 'Tabla Visharad artist passionate about Indian classical music.'
-  },
+  }
 ];
 
 const ACHIEVEMENTS = [
@@ -63,33 +66,6 @@ const ACHIEVEMENTS = [
   { id: 2, icon: '▧', number: '70+', label: 'Art Exhibitions' },
   { id: 3, icon: '▤', number: '200+', label: 'Students Trained' },
   { id: 4, icon: '◎', number: '6+', label: 'Years of Legacy' }
-];
-
-const EVENTS = [
-  {
-    id: 1,
-    title: 'A young man’s journey to promote Konkan culture',
-    year: '2021',
-    image: '/images/artists/event1.jpg'
-  },
-  {
-    id: 2,
-    title: 'Antarang Annual Art Show',
-    year: '2022',
-    image: '/images/artists/event2.jpeg'
-  },
-  {
-    id: 3,
-    title: 'Art Exihibition of Young Artist',
-    year: '2023',
-    image: '/images/artists/event3.jpg'
-  },
-  {
-    id: 4,
-    title: 'Youth Art Festival',
-    year: '2024',
-    image: '/images/artists/event4.jpeg'
-  }
 ];
 
 function About() {
@@ -100,6 +76,7 @@ function About() {
         description="Discover the journey, founder, artists and creative vision of Antarang Art Studio, an academy promoting art and creativity in Virar, Maharashtra."
         path="/about"
       />
+
       <main className="about-page">
 
         {/* ABOUT INTRODUCTION */}
@@ -167,15 +144,25 @@ function About() {
               ))}
             </div>
 
+            {/* CLICKABLE EVENT CARDS */}
             <div className="about-events-grid">
-              {EVENTS.map((event) => (
-                <article className="about-event-card" key={event.id}>
+              {achievements.map((event) => (
+                <Link
+                  to={`/achievements/${event.slug}`}
+                  className="about-event-card"
+                  key={event.id}
+                  aria-label={`View details of ${event.title}`}
+                >
                   <img src={event.image} alt={event.title} />
+
                   <div className="about-event-overlay">
                     <h3>{event.title}</h3>
                     <span>{event.year}</span>
+                    <span className="about-event-view">
+                      View Details →
+                    </span>
                   </div>
-                </article>
+                </Link>
               ))}
             </div>
 

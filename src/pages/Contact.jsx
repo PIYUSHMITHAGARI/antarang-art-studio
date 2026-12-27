@@ -276,8 +276,6 @@ function Contact() {
                 Monday - Saturday
                 <br />
                 Contact us for class timings.
-                <br />
-                Sunday: Closed
               </p>
             </div>
           </div>
