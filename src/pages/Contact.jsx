@@ -273,7 +273,7 @@ function Contact() {
             <div>
               <h3>Timings</h3>
               <p>
-                Monday - Saturday
+                Monday - Sunday
                 <br />
                 Contact us for class timings.
               </p>

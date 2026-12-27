@@ -10,8 +10,13 @@ export const achievements = [
       'A journey dedicated to showcasing and promoting the rich culture, traditions and artistic heritage of Konkan. This initiative highlights the beauty of regional identity and the importance of preserving local culture through creative expression.',
     location: 'Konkan, Maharashtra',
     gallery: [
-      '/images/artists/event1.jpg'
-    ]
+      '/images/achievements/konkan-culture/event1.jpg',
+      '/images/achievements/konkan-culture/event2.jpg',
+      '/images/achievements/konkan-culture/event3.jpg',
+      '/images/achievements/konkan-culture/event4.jpg',
+      '/images/achievements/konkan-culture/event3.jpg',
+      '/images/achievements/konkan-culture/event4.jpg',
+    ],
   },
   {
     id: 2,
@@ -24,8 +29,13 @@ export const achievements = [
       'The Antarang Annual Art Show celebrates the creativity and artistic achievements of students and artists. It provides a platform to showcase artworks, encourage young talent and bring the art community together.',
     location: 'Antarang Art Studio',
     gallery: [
-      '/images/artists/event2.jpeg'
-    ]
+      '/images/achievements/annual-art-show/event1.jpeg',
+      '/images/achievements/annual-art-show/event2.jpeg',
+      '/images/achievements/annual-art-show/event3.jpeg',
+      '/images/achievements/annual-art-show/event4.jpeg',
+      '/images/achievements/annual-art-show/event5.jpeg',
+      '/images/achievements/annual-art-show/event6.jpeg',
+    ],
   },
   {
     id: 3,
@@ -33,13 +43,21 @@ export const achievements = [
     title: 'Art Exhibition of Young Artist',
     year: '2023',
     category: 'Art Exhibition',
-    image: '/images/artists/event3.jpg',
+    image: '/images/artists/event3.jpeg',
     description:
       'An exhibition celebrating the imagination, dedication and creative talent of young artists. The event offers an opportunity to present their artwork and share their artistic journey with visitors.',
     location: 'Maharashtra',
     gallery: [
-      '/images/artists/event3.jpg'
-    ]
+      '/images/achievements/young-artist/event1.jpeg',
+      '/images/achievements/young-artist/event2.jpeg',
+      '/images/achievements/young-artist/event3.jpeg',
+      '/images/achievements/young-artist/event4.jpeg',
+      '/images/achievements/young-artist/event5.jpeg',
+      '/images/achievements/young-artist/event6.jpeg',
+      '/images/achievements/young-artist/event7.jpeg',
+      '/images/achievements/young-artist/event8.jpeg',
+      '/images/achievements/young-artist/event9.jpeg',
+    ],
   },
   {
     id: 4,
@@ -52,7 +70,12 @@ export const achievements = [
       'A celebration of young artistic talent, creativity and cultural expression. The festival brings artists together to share ideas, showcase their work and celebrate the power of art.',
     location: 'Maharashtra',
     gallery: [
-      '/images/artists/event4.jpeg'
-    ]
-  }
+      '/images/achievements/youth-art-festival/event1.jpeg',
+      '/images/achievements/youth-art-festival/event2.jpeg',
+      '/images/achievements/youth-art-festival/event3.jpeg',
+      '/images/achievements/youth-art-festival/event4.jpeg',
+      '/images/achievements/youth-art-festival/event4.jpeg',
+
+    ],
+  },
 ];
