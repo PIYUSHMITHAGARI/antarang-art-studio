@@ -41,7 +41,7 @@ export const achievements = [
     id: 3,
     slug: 'art-exhibition-of-young-artist',
     title: 'Art Exhibition of Young Artist',
-    year: '2023',
+    year: '2026',
     category: 'Art Exhibition',
     image: '/images/artists/event3.jpeg',
     description:
@@ -63,7 +63,7 @@ export const achievements = [
     id: 4,
     slug: 'youth-art-festival',
     title: 'Youth Art Festival',
-    year: '2024',
+    year: '2025',
     category: 'Art Festival',
     image: '/images/artists/event4.jpeg',
     description:
