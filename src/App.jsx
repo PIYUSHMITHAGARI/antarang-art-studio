@@ -6,6 +6,7 @@ import {
   useLocation
 } from 'react-router-dom';
 
+import IntroAnimation from './components/IntroAnimation';
 import Navbar from './components/Navbar';
 import Footer from './components/Footer';
 
@@ -59,6 +60,7 @@ function App() {
       <ScrollToTop />
 
       <div className="app-layout">
+        <IntroAnimation />
         <Navbar />
 
         <main className="main-content">

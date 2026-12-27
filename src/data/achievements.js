@@ -74,7 +74,7 @@ export const achievements = [
       '/images/achievements/youth-art-festival/event2.jpeg',
       '/images/achievements/youth-art-festival/event3.jpeg',
       '/images/achievements/youth-art-festival/event4.jpeg',
-      '/images/achievements/youth-art-festival/event4.jpeg',
+      '/images/achievements/youth-art-festival/event5.jpeg',
 
     ],
   },
