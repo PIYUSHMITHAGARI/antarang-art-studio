@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom';
 import SEO from '../components/SEO';
+import AdmissionEnquiry from '../components/AdmissionEnquiry';
 import '../styles/Courses.css';
 
 const COURSES = [
@@ -251,6 +252,9 @@ function Courses() {
 
           </div>
         </section>
+
+        {/* ADMISSION ENQUIRY FORM */}
+        <AdmissionEnquiry />
 
         {/* STUDENT ARTWORK SHOWCASE */}
         <section className="student-artwork-section">
