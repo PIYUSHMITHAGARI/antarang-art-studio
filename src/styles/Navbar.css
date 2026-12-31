@@ -179,3 +179,118 @@
     height: 40px;
   }
 }
+
+/* MOBILE HEADER ACTIONS */
+
+.mobile-header-actions {
+  display: none;
+  align-items: center;
+  gap: 12px;
+}
+
+.mobile-home-button,
+.mobile-call-button {
+  width: 42px;
+  height: 42px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  text-decoration: none;
+  font-size: 19px;
+  transition: 0.3s ease;
+}
+
+.mobile-home-button {
+  color: #171717;
+  background: #f3f3f3;
+}
+
+.mobile-home-button:hover {
+  background: #e5e5e5;
+}
+
+.mobile-call-button {
+  color: #ffffff;
+  background: #c62828;
+}
+
+.mobile-call-button:hover {
+  background: #991b1b;
+  color: #ffffff;
+}
+
+/* MOBILE NAVBAR */
+
+@media (max-width: 768px) {
+
+  .navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 14px;
+    gap: 8px;
+  }
+
+  .nav-logo {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    min-width: 0;
+  }
+
+  .nav-logo img {
+    width: 43px;
+    height: 43px;
+    object-fit: contain;
+  }
+
+  .nav-logo span {
+    font-size: 13px;
+    letter-spacing: 0.5px;
+    white-space: nowrap;
+  }
+
+  .mobile-header-actions {
+    display: flex;
+  }
+
+  .menu-toggle {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+}
+
+/* SMALL MOBILE SCREENS */
+
+@media (max-width: 380px) {
+
+  .navbar {
+    padding: 9px 8px;
+    gap: 5px;
+  }
+
+  .nav-logo img {
+    width: 36px;
+    height: 36px;
+  }
+
+  .nav-logo span {
+    font-size: 10px;
+    letter-spacing: 0;
+  }
+
+  .mobile-header-actions {
+    gap: 6px;
+  }
+
+  .mobile-home-button,
+  .mobile-call-button {
+    width: 35px;
+    height: 35px;
+    font-size: 16px;
+  }
+
+}

@@ -1,7 +1,12 @@
-
 import { useState } from 'react';
 import { Link, NavLink, useLocation } from 'react-router-dom';
-import { FaBars, FaTimes } from 'react-icons/fa';
+import {
+  FaBars,
+  FaTimes,
+  FaHome,
+  FaPhoneAlt,
+} from 'react-icons/fa';
+
 import '../styles/Navbar.css';
 
 function Navbar() {
@@ -10,7 +15,6 @@ function Navbar() {
 
   const closeMenu = () => setMenuOpen(false);
 
-  // Hide Enquire Now button on Contact page
   const hideEnquiryButton = location.pathname === '/contact';
 
   const navItems = [
@@ -23,22 +27,45 @@ function Navbar() {
 
   return (
     <header className="navbar">
+
+      {/* LOGO */}
       <Link
         to="/"
         className="nav-logo"
         onClick={closeMenu}
-        aria-label="Antarang Art Studio home"
+        aria-label="Antarang Art Studio Home"
       >
         <img
           src="/images/logo.jpeg"
-          alt="Antarang Art Studio"
-          width="60"
-          height="60"
+          alt="Antarang Art Studio Logo"
         />
 
         <span>ANTARANG ART STUDIO</span>
       </Link>
 
+      {/* MOBILE HEADER ACTIONS */}
+      <div className="mobile-header-actions">
+
+        <Link
+          to="/"
+          className="mobile-home-button"
+          onClick={closeMenu}
+          aria-label="Home"
+        >
+          <FaHome />
+        </Link>
+
+        <a
+          href="tel:+917020768027"
+          className="mobile-call-button"
+          aria-label="Call Antarang Art Studio"
+        >
+          <FaPhoneAlt />
+        </a>
+
+      </div>
+
+      {/* MENU TOGGLE */}
       <button
         type="button"
         className="menu-toggle"
@@ -50,6 +77,7 @@ function Navbar() {
         {menuOpen ? <FaTimes /> : <FaBars />}
       </button>
 
+      {/* NAVIGATION LINKS */}
       <nav
         id="primary-navigation"
         className={`nav-links ${menuOpen ? 'active' : ''}`}
@@ -76,6 +104,7 @@ function Navbar() {
           </Link>
         )}
       </nav>
+
     </header>
   );
 }

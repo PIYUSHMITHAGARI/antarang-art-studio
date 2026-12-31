@@ -9,6 +9,7 @@ import {
 import IntroAnimation from './components/IntroAnimation';
 import Navbar from './components/Navbar';
 import Footer from './components/Footer';
+import FloatingWhatsApp from './components/FloatingWhatsApp';
 
 import Home from './pages/Home';
 import About from './pages/About';
@@ -88,6 +89,7 @@ function App() {
         </main>
 
         <Footer />
+        <FloatingWhatsApp />
       </div>
     </BrowserRouter>
   );
